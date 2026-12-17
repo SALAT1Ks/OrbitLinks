@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">OrbitLinks</string>
+    <string name="widget_name">OrbitLinks Соты 2×2</string>
+    <string name="widget_description">Сотовый 2×2 виджет для быстрого запуска веб-ссылок в нужном браузере и аккаунте.</string>
+</resources>
